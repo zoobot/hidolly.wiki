@@ -7,8 +7,9 @@ Choose any IOT project and bring it to fruition!
 The main goal of the project is to do the Balena onboarding process in a fun way. 
 The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo blog post published. 
 
-[Live-the-balena-user-experience](https://github.com/balena-io/balena-io/wiki/Live-the-balena-user-experience)
 [balena-labs-residency](https://github.com/balena-io/balena-io/wiki/balena-labs-residency)
+
+[Live-the-balena-user-experience](https://github.com/balena-io/balena-io/wiki/Live-the-balena-user-experience)
 
 ## Residency Checklist
 0) [ ] Decide on a project!!!
