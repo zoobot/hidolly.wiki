@@ -37,17 +37,39 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 
 
+
+## Masterclasses
+
+- [x] Balena CLI masterclass - a guide to getting started with the balena CLI.
+- [x] Balena CLI advanced masterclass - a guide to the advanced features available in balena CLI.
+- [x] BalenaOS masterclass - an introduction to balenaOS.
+- [x] Balena fleet management masterclass - a guide to managing a fleet with balena.
+- [ ] Balena debugging masterclass - a guide to debugging balena device issues.
+- [ ] Docker masterclass - a guide covering the basics of Docker.
+- [ ] Services masterclass - a guide to developing and deploying services on a balena device.
+
 ## Exploration
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
-I've gotten a few fleets up and have been going through the masterclasses. 
+### Fleet setup
 
-- [ ] Deployed balenaSound
+- [x] Flin
+- [x] Raspberry Pi Zero W (2)
+- [x] Raspberry Pi 4 B
 
-- [ ] balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices
-- [ ] Kerberos.io
-Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
+### Sensors/Externals
+
+- [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed.
+- [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver.
+- [x] Raspberry pi touchscreen display - works great!
+
+### Software
+
+- [x] Setup Edge impulse account
+- [x] Deployed balenaSound - nice! Could pair phone and hear youtube music right away!! env variable for url didnt work?
+- [x] balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices - python syntax error, deploy failed How to kill a release when deploy fails?
+- [x] Kerberos.io - fail, didn't have correct hardware - Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
 
 - [ ] have edited balenaDash to serve up some new webpages/sounds. 
 
