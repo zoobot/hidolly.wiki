@@ -8,7 +8,7 @@ The main goal of the project is to do the Balena onboarding process in a fun way
 The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo blog post published. 
 
 ## Residency Checklist
-
+0) [ ] Decide on a project!!!
 1) [ ] Work on a project that is interesting to me (Would be nice to figure out a project for global warming issues)
 2) [ ] Learn how balenaCloud, balenaHub, balenaCli, works - Go through the Balena masterclasses, build a fleet
 3) [ ] Publish MVP 1st round finished software project to fleet
@@ -17,15 +17,20 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ## Labs residency ideas (In order of personal interest)
 
+### Top Contenders
+
 - [ ] CubeSat to do tree tracking/earth monitoring
 - [ ] Ocean water level/elevation high tide tracker buoy
+- [ ] Thermal camera skin cancer detector, augmented bathroom mirror, using Edge Impulse
 - [ ] low weight robot string trimmer built using ROScore (Christian?)
-- [ ] Thermal camera skin/breast cancer detector using AI image training
 - [ ] DonkeyCar fleet car (I already have some of the hardware and can go to races near my house to get community input/training)
 - [ ] QR code tree inventory scanner for tree planting field work/tree planner coordination (probably better done on the phone)
 - [ ] YouTube music player for kids with bluetooth speakers and built-in display (kid loves music but don't want him carrying around ipad constantly. Glue ipad to wall?)
-- [ ] YouTube music player for kids based off balenaSound
-- [ ] Pond camera and wildlife tracker
+
+### Other Contenders
+
+- [ ] YouTube music player for kids based off balenaSound (hook it up with the balenaDash?)
+- [ ] Pond camera wildlife tracker of animals drinking and fishing for mosquito fish
 - [ ] Doorbell arm holding eyeball camera
 - [ ] Drone/city wide tree inventory health
 - [ ] Thermal camera roof/basement moisture monitor
