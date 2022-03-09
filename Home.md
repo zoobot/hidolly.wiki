@@ -19,7 +19,7 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ### Top Contenders
 
-- [ ] CubeSat to do tree tracking/earth monitoring
+- [ ] CubeSat to do tree coverage, icecap monitoring
 - [ ] Ocean water level/elevation high tide tracker buoy
 - [ ] Thermal camera skin cancer detector, augmented bathroom mirror, using Edge Impulse
 - [ ] low weight robot string trimmer built using ROScore (Christian?)
