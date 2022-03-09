@@ -36,7 +36,15 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
-I've gotten a few fleets up and have been going through the masterclasses. Have deployed balenaSound, balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices, have edited balenaDash to serve up some new webpages/sounds. 
+I've gotten a few fleets up and have been going through the masterclasses. 
+
+- [ ] Deployed balenaSound
+
+- [ ] balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices
+- [ ] Kerberos.io
+Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
+
+- [ ] have edited balenaDash to serve up some new webpages/sounds. 
 
 ## Chosen Project
 
