@@ -64,7 +64,6 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 [Open AI's image generator using GPT2](https://openai.com/blog/image-gpt/#fromlanguagegpttoimagegpt)
 
-<iframe id="reddit-embed" src="https://www.redditmedia.com/r/MediaSynthesis/comments/taklim/magic_books_this_is_one_of_my_latest_works/?ref_source=embed&amp;ref=share&amp;embed=true" sandbox="allow-scripts allow-same-origin allow-popups" style="border: none;" height="639" width="640" scrolling="no"></iframe>
 
 ### Water Bouy
 I kinda wanted to have a bouy by my kid's school so the children can read the tide depth on the fence facing the water.
