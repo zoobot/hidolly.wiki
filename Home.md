@@ -39,7 +39,7 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 - [ ] CubeSat to do tree coverage, icecap monitoring, and secret love: solar images [SOHO](https://sohowww.nascom.nasa.gov/data/realtime-images.html) [Parker Probe](https://www.nasa.gov/content/goddard/parker-solar-probe)
 - [ ] Ocean water level/elevation high tide tracker buoy
-- [ ] Art generator
+- [ ] Art generator - take a few pictures with camera, do AI mashup with photos and previous paintings
 - [ ] Thermal camera skin cancer detector, augmented bathroom mirror, using Edge Impulse
 - [ ] low weight RC car string trimmer built using ROScore or something
 - [ ] DonkeyCar fleet car (I already have some of the hardware and can go to races near my house to get community input/training)
