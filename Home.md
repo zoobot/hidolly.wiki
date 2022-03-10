@@ -76,7 +76,7 @@ Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and g
 
 ![Sensors and Gear possibilities aka What I have in the house](https://github.com/zoobot/balena-residency-zoobot/blob/main/assets/IMG_7295.JPG)
 
-- [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if @rahul-thakoor is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
+- [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if [@rahul-thakoor](https://github.com/rahul-thakoor) is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
 - [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver.
 - [x] Raspberry pi touchscreen display - works great!
 
@@ -107,4 +107,4 @@ Challenges:
 >#status
 
 ### Sources of ideas and notes:
-[Thanks for the residency template on ramirogm's residency plan](https://github.com/ramirogm/residency01)
+[Thanks for the residency template on Ramiro's residency plan](https://github.com/ramirogm/residency01)
