@@ -70,6 +70,8 @@ I kinda wanted to have a bouy by my kid's school so the children can read the ti
 However, ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and possibly expensive salt water hardened gear. Could there be a cheaper solution?
 A common way to gauge tides is via water column attached to a dock with a pressure sensor sensing the difference between atmospheric pressure and using air pressure. This way nothing really gets wet except inside the tube. Somehow this doesn't seem very exciting to me, though its a cool solution. The city bureaucracy involved in mounting something like that at the school is insurmountable currently for my time scope. A depth buoy doplar sonar sensor like on boat depth sensors sounds more interesting. 
 
+[How fish finders and sonar depth sensors work](https://deepersonar.com/us/en_us/how-it-works/how-sonars-work)
+
 [SeaGuardII DCP Wav](https://www.aanderaa.com/acoustic-based-wave)
 
 [Waterproof Ultrasonic Distance Sensors](https://www.youtube.com/watch?v=h6321UBATps)
