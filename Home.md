@@ -39,9 +39,6 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 - [ ] Drone/city wide tree inventory health
 - [ ] Thermal camera roof/basement moisture monitor
 
-
-
-
 ## Masterclasses
 
 - [x] Balena CLI masterclass - a guide to getting started with the balena CLI.
@@ -61,6 +58,12 @@ Ocean water depth sensors are a known solved issue with tide charts and iphone a
 [Ocean Farming Needs](https://www.aanderaa.com/media/pdfs/mission-water-aquaculture.pdf)
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
+### ROS robot trimmer
+Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
+
+### ROS robot trimmer
+Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
+
 
 
 ### Fleet setup
@@ -71,18 +74,19 @@ Ocean water depth sensors are a known solved issue with tide charts and iphone a
 
 ### Sensors/Externals
 
-- [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed.
+![Sensors and Gear possibilities aka What I have in the house](https://github.com/zoobot/balena-residency-zoobot/blob/main/assets/IMG_7295.JPG)
+
+- [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if @rahul-thakoor is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
 - [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver.
 - [x] Raspberry pi touchscreen display - works great!
 
-### Software
+### Examples tested
 
-- [x] Setup Edge impulse account
+- [x] Setup Edge impulse account to work with birdwatcher
 - [x] Deployed balenaSound - nice! Could pair phone and hear youtube music right away!! env variable for url didnt work?
-- [x] balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices - python syntax error, deploy failed How to kill a release when deploy fails?
+- [x] balenaCam got me in a real rabbit hole since I couldn't get it to work on any devices - python syntax error, deploy failed How to kill a release when deploy from git to UI fails?
 - [x] Kerberos.io - fail, didn't have correct hardware - Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
-
-- [ ] have edited balenaDash to serve up some new webpages/sounds. 
+- [x] have edited balenaDash to serve up some new webpages/sounds. 
 
 
 ## Notes
