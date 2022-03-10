@@ -53,9 +53,13 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ### Water Bouy
 Ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and expensive salt water hardened water tube pressure sensors and doplar sonar sensors for boats. Not sure I want to go down this path except that there seems nothing cheap?
+
 [SeaGuardII DCP Wav](https://www.aanderaa.com/acoustic-based-wave)
+
 [Waterproof Ultrasonic Distance Sensors](https://www.youtube.com/watch?v=h6321UBATps)
+
 [Ocean Farming Needs](https://www.aanderaa.com/media/pdfs/mission-water-aquaculture.pdf)
+
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
 ### ROS robot trimmer
@@ -63,8 +67,16 @@ Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and g
 
 ### ROS robot trimmer
 Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
+wondering if I should try ROS2 to compare it with Christian's project on ROS1 or stick with ROS1 so we can add support and sensors to the same code base.
 
+[ROS-core](https://github.com/cristidragomir97/ros-core)
 
+[balena-ros2-foxy-base](https://github.com/balena-io-examples/balena-ros2-foxy-base)
+
+[ROS-AutonomousVehicle](https://github.com/balena-io-examples/ROS-AutonomousVehicle)
+
+### Thermal Camera
+Will test one out on the balenaSense image today
 
 ### Fleet setup
 
@@ -79,6 +91,10 @@ Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and g
 - [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if [@rahul-thakoor](https://github.com/rahul-thakoor) is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
 - [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver.
 - [x] Raspberry pi touchscreen display - works great!
+- [ ] Thermal Sensor Adafruit MLX90640 55degree/110degree
+- [ ] Motion Sensor
+- [ ] Ping Sensor
+- [ ] IR/Light Sensor
 
 ### Examples tested
 
