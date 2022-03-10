@@ -84,7 +84,9 @@ wondering if I should try ROS2 to compare it with Christian's project on ROS1 or
 [ROS-AutonomousVehicle](https://github.com/balena-io-examples/ROS-AutonomousVehicle)
 
 ### Thermal Camera
-Will test one out on the balenaSense image today
+Will test one out on the balenaSense image today 
+
+[Balena Sensor Block](https://www.balena.io/blog/balenablocks-in-depth-sensor-and-pulse/)
 
 ### Fleet setup
 
