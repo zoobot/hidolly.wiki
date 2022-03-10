@@ -60,6 +60,10 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ## Exploration
 
+### Art Generator
+
+[Open AI's image generator using GPT2](https://openai.com/blog/image-gpt/#fromlanguagegpttoimagegpt)
+
 ### Water Bouy
 I kinda wanted to have a bouy by my kid's school so the children can read the tide depth on the fence facing the water.
 However, ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and possibly expensive salt water hardened gear. Could there be a cheaper solution?
