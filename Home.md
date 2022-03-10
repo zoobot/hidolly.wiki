@@ -54,7 +54,14 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ## Exploration
 
+### Water Bouy
+Ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and expensive salt water hardened water tube pressure sensors and doplar sonar sensors for boats. Not sure I want to go down this path except that there seems nothing cheap?
+[SeaGuardII DCP Wav](https://www.aanderaa.com/acoustic-based-wave)
+[Waterproof Ultrasonic Distance Sensors](https://www.youtube.com/watch?v=h6321UBATps)
+[Ocean Farming Needs](https://www.aanderaa.com/media/pdfs/mission-water-aquaculture.pdf)
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
+
+
 
 ### Fleet setup
 
@@ -76,6 +83,10 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 - [x] Kerberos.io - fail, didn't have correct hardware - Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
 
 - [ ] have edited balenaDash to serve up some new webpages/sounds. 
+
+
+## Notes
+
 
 ## Chosen Project
 
