@@ -30,7 +30,7 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 - [ ] Ocean water level/elevation high tide tracker buoy
 - [ ] Art generator
 - [ ] Thermal camera skin cancer detector, augmented bathroom mirror, using Edge Impulse
-- [ ] low weight robot string trimmer built using ROScore (Christian?)
+- [ ] low weight RC car string trimmer built using ROScore or something
 - [ ] DonkeyCar fleet car (I already have some of the hardware and can go to races near my house to get community input/training)
 - [ ] QR code tree inventory scanner for tree planting field work/tree planner coordination (probably better done on the phone)
 - [ ] YouTube music player for kids with bluetooth speakers and built-in display (kid loves music but don't want him carrying around ipad constantly. Glue ipad to wall?)
