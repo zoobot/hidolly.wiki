@@ -86,6 +86,10 @@ wondering if I should try ROS2 to compare it with Christian's project on ROS1 or
 ### Thermal Camera
 Will test one out on the balenaSense image today 
 
+[iio](https://wiki.analog.com/software/linux/docs/iio/iio)
+
+[Balena Sensor Block Git](https://github.com/balenablocks/sensor)
+
 [Balena Sensor Block](https://www.balena.io/blog/balenablocks-in-depth-sensor-and-pulse/)
 
 ### Fleet setup
@@ -105,6 +109,7 @@ Will test one out on the balenaSense image today
 - [ ] Motion Sensor
 - [ ] Ping Sensor
 - [ ] IR/Light Sensor
+- [ ] (Pressure sensor)(https://www.automationdirect.com/adc/shopping/catalog/process_control_-a-_measurement/pressure_sensors/pressure_transmitters#sort=undefined%20asc&start=0)
 
 ### Examples tested
 
