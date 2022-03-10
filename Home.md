@@ -37,7 +37,7 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ### Top Contenders
 
-- [ ] CubeSat to do tree coverage, icecap monitoring, and secret love: solar images [SOHO](https://sohowww.nascom.nasa.gov/data/realtime-images.html)[Parker Probe](https://www.nasa.gov/content/goddard/parker-solar-probe)
+- [ ] CubeSat to do tree coverage, icecap monitoring, and secret love: solar images [SOHO](https://sohowww.nascom.nasa.gov/data/realtime-images.html) [Parker Probe](https://www.nasa.gov/content/goddard/parker-solar-probe)
 - [ ] Ocean water level/elevation high tide tracker buoy
 - [ ] Art generator
 - [ ] Thermal camera skin cancer detector, augmented bathroom mirror, using Edge Impulse
