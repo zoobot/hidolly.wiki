@@ -22,6 +22,17 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 5) [ ] Publish MVP 1st round finished software project to fleet
 7) [ ] Publish blog post and get feedback
 
+## Masterclasses
+
+- [x] Balena CLI masterclass - a guide to getting started with the balena CLI.
+- [x] Balena CLI advanced masterclass - a guide to the advanced features available in balena CLI.
+- [x] BalenaOS masterclass - an introduction to balenaOS.
+- [x] Balena fleet management masterclass - a guide to managing a fleet with balena.
+- [ ] Balena debugging masterclass - a guide to debugging balena device issues.
+- [ ] Docker masterclass - a guide covering the basics of Docker.
+- [ ] Services masterclass - a guide to developing and deploying services on a balena device.
+
+
 ## Labs residency ideas (In order of personal interest)
 
 ### Top Contenders
@@ -43,20 +54,16 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 - [ ] Drone/city wide tree inventory health
 - [ ] Thermal camera roof/basement moisture monitor
 
-## Masterclasses
+### Discard pile?
 
-- [x] Balena CLI masterclass - a guide to getting started with the balena CLI.
-- [x] Balena CLI advanced masterclass - a guide to the advanced features available in balena CLI.
-- [x] BalenaOS masterclass - an introduction to balenaOS.
-- [x] Balena fleet management masterclass - a guide to managing a fleet with balena.
-- [ ] Balena debugging masterclass - a guide to debugging balena device issues.
-- [ ] Docker masterclass - a guide covering the basics of Docker.
-- [ ] Services masterclass - a guide to developing and deploying services on a balena device.
+- [x] CubeSat to do tree coverage, icecap monitoring - will take too long for current residency, better scope for long term hack nights
 
 ## Exploration
 
 ### Water Bouy
-Ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and expensive salt water hardened water tube pressure sensors and doplar sonar sensors for boats. Not sure I want to go down this path except that there seems nothing cheap?
+I kinda wanted to have a bouy by my kid's school so the children can read the tide depth on the fence facing the water.
+However, ocean water depth sensors are a known solved issue with tide charts and iphone apps, moon math, and possibly expensive salt water hardened gear. Could there be a cheaper solution?
+A common way to gauge tides is via water column attached to a dock with a pressure sensor sensing the difference between atmospheric pressure and using air pressure. This way nothing really gets wet except inside the tube. Somehow this doesn't seem very exciting to me, though its a cool solution. The city bureaucracy involved in mounting something like that at the school is insurmountable currently for my time scope. A depth buoy doplar sonar sensor like on boat depth sensors sounds more interesting. 
 
 [SeaGuardII DCP Wav](https://www.aanderaa.com/acoustic-based-wave)
 
@@ -65,9 +72,6 @@ Ocean water depth sensors are a known solved issue with tide charts and iphone a
 [Ocean Farming Needs](https://www.aanderaa.com/media/pdfs/mission-water-aquaculture.pdf)
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
-
-### ROS robot trimmer
-Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
 
 ### ROS robot trimmer
 Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
@@ -93,7 +97,7 @@ Will test one out on the balenaSense image today
 ![Sensors and Gear possibilities aka What I have in the house](https://github.com/zoobot/balena-residency-zoobot/blob/main/assets/IMG_7295.JPG)
 
 - [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if [@rahul-thakoor](https://github.com/rahul-thakoor) is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
-- [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver.
+- [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver. deprecated code rabbithole.
 - [x] Raspberry pi touchscreen display - works great!
 - [ ] Thermal Sensor Adafruit MLX90640 55degree/110degree
 - [ ] Motion Sensor
@@ -108,9 +112,7 @@ Will test one out on the balenaSense image today
 - [x] Kerberos.io - fail, didn't have correct hardware - Issues with Raspberry pi zero and php 7 - git issues rabbit hole!!
 - [x] have edited balenaDash to serve up some new webpages/sounds. 
 
-
 ## Notes
-
 
 ## Chosen Project
 
