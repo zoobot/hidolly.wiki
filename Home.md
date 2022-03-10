@@ -11,12 +11,16 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 
 ## Residency Checklist
-0) [ ] Decide on a project!!!
-1) [ ] Work on a project that is interesting to me (Would be nice to figure out a project for global warming issues)
-2) [ ] Learn how balenaCloud, balenaHub, balenaCli, works - Go through the Balena masterclasses, build a fleet
-3) [ ] Publish MVP 1st round finished software project to fleet
-4) [ ] Use some hardware
-5) [ ] Publish blog post and get feedback
+
+0) [ ] Go through the Balena masterclasses
+1) [ ] Learn how balenaCloud, balenaHub, balenaCli works
+2) [x] build a fleet
+3) [ ] Decide on a project!!!
+4) [x] Use some hardware
+5) [x] Research sensors
+4) [x] Document steps
+5) [ ] Publish MVP 1st round finished software project to fleet
+7) [ ] Publish blog post and get feedback
 
 ## Labs residency ideas (In order of personal interest)
 
