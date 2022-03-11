@@ -80,6 +80,12 @@ A common way to gauge tides is via water column attached to a dock with a pressu
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
+
+### Thermal Camera skin cancer detection
+
+[Characterization of thermographic images of skin
+cancer lesions using digital image processing](https://iopscience.iop.org/article/10.1088/1742-6596/1221/1/012076/pdf)
+
 ### ROS robot trimmer
 Have been reading through ROS docs, watching the Balena Happy Hour on ROS, and going through Christian's code.
 wondering if I should try ROS2 to compare it with Christian's project on ROS1 or stick with ROS1 so we can add support and sensors to the same code base.
