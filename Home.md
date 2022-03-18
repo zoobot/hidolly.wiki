@@ -80,6 +80,11 @@ A common way to gauge tides is via water column attached to a dock with a pressu
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
 
+### Make AN Art
+Create an art with CLIP and GAN with speech to text input
+So far I have just been researching and playing around with various ai's, seeing what's evolved since I last took interest in the field of ai. I am feeling left out of the whole ai field and had a lot of catching up to do!! There's some pretty cool stuff, I really want to use some form of openai's DALL-e.
+
+[mozilla speech to text](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition)
 
 ### Thermal Camera skin cancer detection
 
