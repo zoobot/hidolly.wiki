@@ -7,7 +7,7 @@
 
 ### What I like about this:
 
-I feel I have been missing out on theee AI art explosion, this was great fun to explore the various tools, papers, and usage.
+I feel I have been missing out on theee AI explosion as I didn't have time during my last job. This was great fun to explore the various tools, papers, and usage.
 
 ### Challenges:
 
