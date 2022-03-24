@@ -1,0 +1,21 @@
+#Hi-Dolly
+
+## Chosen Balena Residency Project: hi-dolly - sms or speech to text, txt to dalle connector
+
+What I like about this:
+
+I feel I have been missing out on theee AI art explosion, this was great fun to explore the various tools, papers, and usage.
+
+Challenges:
+
+The residency has been a great time of research! One of the fantastic things I've learned in my deep internets research is that 70% of the code no longer works. 70% is an overly polite percentage and it is polite to be polite. 
+
+![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
+
+99% of denvercoder's code libraries that I need to finish my residency was written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up.
+
+### MVP Goals
+
+
+
+### Stretch Goals
