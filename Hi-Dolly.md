@@ -11,7 +11,7 @@ I feel I have been missing out on theee AI explosion as I didn't have time durin
 
 ### Challenges:
 
-The residency has been a great time of research! One of the fantastic things I've learned in my deep internets research is that 70% of the code no longer works. 70% is an overly polite percentage and it is polite to be polite. 
+The residency has been a great time of research! One of the fantastic things I've learned in my deep research is that 70% of the code on the internet no longer works. 70% is an overly polite percentage and it is polite to be polite. 
 
 ![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
 
