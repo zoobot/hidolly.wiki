@@ -9,6 +9,8 @@
 
 I feel I have been missing out on theee AI explosion as I didn't have time during my last job. This was great fun to explore the various tools, papers, and usage.
 
+![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
+
 ### Challenges:
 
 The residency has been a great time of research! One of the fantastic things I've learned in my deep research is that 70% of the code on the internet no longer works. 70% is an overly polite percentage and it is polite to be polite. 
