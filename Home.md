@@ -12,10 +12,10 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ## Residency Checklist
 
-0) [ ] Go through the Balena masterclasses
-1) [ ] Learn how balenaCloud, balenaHub, balenaCli works
+0) [x] Go through the Balena masterclasses
+1) [-] Learn how balenaCloud, balenaHub, balenaCli, balenaAPI works
 2) [x] build a fleet
-3) [ ] Decide on a project!!!
+3) [x] Decide on a project!!!
 4) [x] Use some hardware
 5) [x] Research sensors
 4) [x] Document steps
@@ -29,8 +29,8 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 - [x] BalenaOS masterclass - an introduction to balenaOS.
 - [x] Balena fleet management masterclass - a guide to managing a fleet with balena.
 - [ ] Balena debugging masterclass - a guide to debugging balena device issues.
-- [ ] Docker masterclass - a guide covering the basics of Docker.
-- [ ] Services masterclass - a guide to developing and deploying services on a balena device.
+- [x] Docker masterclass - a guide covering the basics of Docker.
+- [x] Services masterclass - a guide to developing and deploying services on a balena device.
 
 
 ## Labs residency ideas (In order of personal interest)
@@ -62,7 +62,12 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 
 ### Art Generator
 
+Create an art with CLIP and GAN with speech to text input
+So far I have just been researching and playing around with various ai's, seeing what's evolved since I last took interest in the field of ai. I am feeling left out of the whole ai field and had a lot of catching up to do!! There's some pretty cool stuff, I really want to use some form of openai's DALL-e.
+
 [Open AI's image generator using GPT2](https://openai.com/blog/image-gpt/#fromlanguagegpttoimagegpt)
+
+[mozilla speech to text](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition)
 
 
 ### Water Bouy
@@ -79,12 +84,6 @@ A common way to gauge tides is via water column attached to a dock with a pressu
 [Ocean Farming Needs](https://www.aanderaa.com/media/pdfs/mission-water-aquaculture.pdf)
 
 ![For the sake of Simplicity](https://imgs.xkcd.com/comics/for_the_sake_of_simplicity.png)
-
-### Make AN Art
-Create an art with CLIP and GAN with speech to text input
-So far I have just been researching and playing around with various ai's, seeing what's evolved since I last took interest in the field of ai. I am feeling left out of the whole ai field and had a lot of catching up to do!! There's some pretty cool stuff, I really want to use some form of openai's DALL-e.
-
-[mozilla speech to text](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition)
 
 ### Thermal Camera skin cancer detection
 
@@ -113,6 +112,7 @@ Will test one out on the balenaSense image today
 ### Fleet setup
 
 - [x] Flin
+- [x] Intel NUC
 - [x] Raspberry Pi Zero W (2)
 - [x] Raspberry Pi 4 B
 
@@ -123,7 +123,7 @@ Will test one out on the balenaSense image today
 - [ ] Raspberry Pi Camera - have not had much luck getting this to work. I think its working on one pi zero but not sure where to look at it because the webrtc and balena cam deploys failed. Wondering if [@rahul-thakoor](https://github.com/rahul-thakoor) is having similar issues as he has a testing thread going on flowdock. [Issue 99](https://github.com/balenalabs/balena-cam/issues/99)
 - [ ] MotoZero motor - need driver - I tried an old project with Johnny five driver for this but the library deprecated and fails. Will try Python driver. deprecated code rabbithole.
 - [x] Raspberry pi touchscreen display - works great!
-- [ ] Thermal Sensor Adafruit MLX90640 55degree/110degree
+- [x] Thermal Sensor Adafruit MLX90640 55degree/110degree
 - [ ] Motion Sensor
 - [ ] Ping Sensor
 - [ ] IR/Light Sensor
@@ -138,24 +138,6 @@ Will test one out on the balenaSense image today
 - [x] have edited balenaDash to serve up some new webpages/sounds. 
 
 ## Notes
-
-## Chosen Project: hi-dolly - a speech to text, txt to dalle connector
-
-
-
-What I like about this:
-
-Challenges:
-
-The residency has been a great time of research! One of the fantastic things I've learned in my deep internets research is that 70% of the code no longer works. 70% is an overly polite percentage and it is polite to be polite. 
-
-![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
-
-99% of denvercoder's code libraries that I need to finish my residency was written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up.
-
-### MVP Goals
-
-### Stretch Goals
 
 ## Previous projects
 
