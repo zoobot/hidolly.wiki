@@ -1,9 +1,11 @@
 # Hi-Dolly
 ### SMS or speech2txt, txt to dalle connector
 
-## Goals
+## Goals:
 
 [Hi-Dolly](https://docs.google.com/drawings/d/11IcMJmlmaEUsNaW8wVLDBWgtVw_P4dC0u0-IwSdXxZE/edit)
+
+## MVP
 
 ## What I like about this:
 
@@ -19,4 +21,4 @@ AI's an exciting field! For this Balena Residency, I floundered around researchi
 
 95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
 
-
+## Success: 
