@@ -9,7 +9,7 @@
 
 ## What I like about this:
 
-For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. AI's an exciting field! This was great fun to explore the various tools, papers, and usage.
+For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. AI's an exciting field! It's great fun to explore the various tools, papers, and usage.
 
 ## Challenges:
 
