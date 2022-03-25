@@ -7,7 +7,7 @@
 
 ## What I like about this:
 
-AI's an exciting field! For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, CLIP, . This was great fun to explore the various tools, papers, and usage.
+AI's an exciting field! For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. This was great fun to explore the various tools, papers, and usage.
 
 ![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
