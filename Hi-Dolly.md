@@ -23,4 +23,6 @@ If you need something to make you feel better about the challenges, google ["bro
 
 ![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
+Keep pushing through the challenges you cat code warriors.
+
 ## Success: 
