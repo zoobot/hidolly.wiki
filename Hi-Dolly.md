@@ -1,4 +1,4 @@
-#Hi-Dolly
+# Hi-Dolly
 ## SMS or speech2txt, txt to dalle connector
 
 ### Goals
