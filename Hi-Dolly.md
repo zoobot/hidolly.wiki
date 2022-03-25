@@ -17,7 +17,7 @@ For this Balena Residency, I floundered around researching various things and th
 
 ![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
 
-95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to put electric tape on it but she's on vacation and she only has scotch tape which holds the wire poorly and may cause a fire.
+95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues, if the wire does come off, you have to call Jeff's gramma to put electric tape on the wire but currently she's on vacation and she only has access to scotch tape which she can mail to her neighbors house who can run over and tape down the wire, though please note, scotch tape holds the wire poorly and may cause a fire.
 
 If you need something to make you feel better about the challenges, google ["broken code"](https://www.google.com/search?q=broken+code&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiFxrKpmOL2AhVLHTQIHZxBDNYQ_AUoAXoECAEQAw&biw=1247&bih=970&dpr=1) and see all these images of cats come up.
 
