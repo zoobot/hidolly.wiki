@@ -11,8 +11,6 @@
 
 AI's an exciting field! For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. This was great fun to explore the various tools, papers, and usage.
 
-![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
-
 ## Challenges:
 
 70% of the code on the internet no longer works. It is polite to be polite about overly polite percentages. 
@@ -20,5 +18,9 @@ AI's an exciting field! For this Balena Residency, I floundered around researchi
 ![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
 
 95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
+
+If you need something to make you feel better about the challenges, google "broken code" and see all these images of cats come up.
+
+![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
 ## Success: 
