@@ -1,5 +1,5 @@
 #Hi-Dolly
-### sms or speech to text, txt to dalle connector
+SMS or speech2txt, txt to dalle connector
 
 ### Goals
 
