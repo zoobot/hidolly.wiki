@@ -17,6 +17,6 @@ AI's an exciting field! For this Balena Residency, I floundered around researchi
 
 ![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
 
-95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) during and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
+95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
 
 
