@@ -1,17 +1,17 @@
 # Hi-Dolly
-## SMS or speech2txt, txt to dalle connector
+### SMS or speech2txt, txt to dalle connector
 
-### Goals
+## Goals
 
 [Hi-Dolly](https://docs.google.com/drawings/d/11IcMJmlmaEUsNaW8wVLDBWgtVw_P4dC0u0-IwSdXxZE/edit)
 
-### What I like about this:
+## What I like about this:
 
 AI's an exciting field! For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, CLIP, . This was great fun to explore the various tools, papers, and usage.
 
 ![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
-### Challenges:
+## Challenges:
 
 70% of the code on the internet no longer works. It is polite to be polite about overly polite percentages. 
 
