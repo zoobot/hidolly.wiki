@@ -19,7 +19,7 @@ AI's an exciting field! For this Balena Residency, I floundered around researchi
 
 95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
 
-If you need something to make you feel better about the challenges, google ("broken code")(https://www.google.com/search?q=broken+code&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiFxrKpmOL2AhVLHTQIHZxBDNYQ_AUoAXoECAEQAw&biw=1247&bih=970&dpr=1) and see all these images of cats come up.
+If you need something to make you feel better about the challenges, google ["broken code"](https://www.google.com/search?q=broken+code&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiFxrKpmOL2AhVLHTQIHZxBDNYQ_AUoAXoECAEQAw&biw=1247&bih=970&dpr=1) and see all these images of cats come up.
 
 ![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
