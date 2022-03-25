@@ -1,22 +1,22 @@
 #Hi-Dolly
 ### sms or speech to text, txt to dalle connector
 
-### MVP Goals
+### Goals
 
-### Stretch Goals
+[Hi-Dolly](https://docs.google.com/drawings/d/11IcMJmlmaEUsNaW8wVLDBWgtVw_P4dC0u0-IwSdXxZE/edit)
 
 ### What I like about this:
 
-I feel I have been missing out on theee AI explosion as I didn't have time during my last job. This was great fun to explore the various tools, papers, and usage.
+AI's an exciting field! For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, CLIP, . This was great fun to explore the various tools, papers, and usage.
 
 ![warriors](https://static.wikia.nocookie.net/warriors/images/6/64/TBC-Arc.png/revision/latest/scale-to-width-down/350?cb=20210416032457)
 
 ### Challenges:
 
-The residency has been a great time of research! One of the fantastic things I've learned in my deep research is that 70% of the code on the internet no longer works. 70% is an overly polite percentage and it is polite to be polite. 
+70% of the code on the internet no longer works. It is polite to be polite about overly polite percentages. 
 
 ![wisdom_of_the_ancients](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
 
-99% of denvercoder's code libraries that I need to finish my residency was written in [Crystal](https://crystal-lang.org/) and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up.
+95% of the's code libraries that I wanted to use in my residency were written in [Crystal](https://crystal-lang.org/) during and deployed to the first raspberry pi ever made which promptly got run over by an ATV and then hotwired to a hedge clipper battery and on button to get it to power up, it is no longer supported because the battery wire comes off all the time due to soldering issues. When that happens, you have to call Jeff's gramma to solder it back or put electric tape on it but she's on vacation and didn't bring her computer.
 
 
