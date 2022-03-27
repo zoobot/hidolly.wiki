@@ -4,12 +4,15 @@
 ## Goals:
 
 [Hi-Dolly](https://docs.google.com/drawings/d/11IcMJmlmaEUsNaW8wVLDBWgtVw_P4dC0u0-IwSdXxZE/edit)
+Recently my friends and I have been tasked with created a little library for our kids school. While looking up build ideas, we came across mini art galleries. They are so cute!! I thought it would be fun to make a mini ai art gallery. The Goal is to make a mini art gallery with two AI mini art wall displays and a mini Exploratorium type science sculpture sharing studio in the center. 
 
 ## MVP
 
+SMS to mongo to AI image generation.
+
 ## What I like about this:
 
-For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. AI's an exciting field! It's great fun to explore the various tools, papers, and usage.
+For this Balena Residency, I floundered around researching various things and then migrated towards researching DALL-E, VQGAN/CLIP. AI's an exciting field, I especially love image generation and natural language processing areas! It's great fun to explore the various tools, papers, and usage.
 
 ## Challenges:
 
