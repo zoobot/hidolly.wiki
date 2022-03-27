@@ -4,6 +4,7 @@
 ## Goals:
 
 [Hi-Dolly](https://docs.google.com/drawings/d/11IcMJmlmaEUsNaW8wVLDBWgtVw_P4dC0u0-IwSdXxZE/edit)
+
 Recently my friends and I have been tasked with created a little library for our kids school. While looking up build ideas, we came across mini art galleries. They are so cute!! I thought it would be fun to make a mini ai art gallery. The Goal is to make a mini art gallery with two AI mini art wall displays and a mini Exploratorium type science sculpture sharing studio in the center. 
 
 ## MVP
