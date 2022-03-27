@@ -13,7 +13,7 @@ The aim of the Residency is to get an MVP IOT project onto balenaHub and a howTo
 ## Residency Checklist
 
 0) [x] Go through the Balena masterclasses
-1) [-] Learn how balenaCloud, balenaHub, balenaCli, balenaAPI works
+1) [x] Learn how basics of balenaCloud, balenaHub, balenaCli, balenaAPI work
 2) [x] build a fleet
 3) [x] Decide on a project!!!
 4) [x] Use some hardware
