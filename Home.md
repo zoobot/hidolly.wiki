@@ -1,4 +1,4 @@
-# Hi-Dolly Setup
+# HiDolly Setup
 
 # Docs
 
